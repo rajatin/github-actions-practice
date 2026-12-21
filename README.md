@@ -1,2 +1,5 @@
 # github-actions-practice
-This repo is for practicing Github Actions
+
+## Concepts
+
+## 1.Workflows
